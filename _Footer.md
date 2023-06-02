@@ -1,0 +1,1 @@
+<img src="hotel lesna.jpg" alt="Italian Trulli">
